@@ -69,3 +69,9 @@ Approaching a small incline from the side and flicking towards it when approachi
 ![Simply skating towards the corner](https://github.com/Fluffacorn/KFQuakeWikiImages/blob/main/9.gif)
 Air Strafing | x
 ------------- | -------------
+
+## Grind Strafing
+
+## Port Pass
+
+##

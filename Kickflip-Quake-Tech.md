@@ -16,6 +16,13 @@ Can be done on any Slippy Trippi compatible slope. When approaching said slope a
 Air Strafing | ✔
 ------------- | -------------
 
+## Grind Strafing
+![A Grind Strafe](https://github.com/Fluffacorn/KFQuakeWikiImages/blob/main/11.gif)
+
+Jumping or falling off of a grind will unlock air strafing.
+Air Strafing | ✔
+------------- | -------------
+
 ## Slope Sling
 ![A Slope Sling](https://github.com/Fluffacorn/KFQuakeWikiImages/blob/main/1.gif)
 
@@ -37,28 +44,12 @@ Falling off of an edge (on an incline or a flat surface) will unlock the ability
 Air Strafing | ✔
 ------------- | -------------
 
-## Hippo Hop!!!
-![Hippo Hop!!!](https://github.com/Fluffacorn/KFQuakeWikiImages/blob/main/6.gif)
-
-Currently only known to occur on one map, [**Hippos! By Terara/JStatz**](https://github.com/Fluffacorn/KFQuakeWikiImages/blob/main/hippos.bsp). It has been uploaded for this reason. It appears to only consistently work on one hippo, directly across from spawn. On it's rise, the player will be stuck to the hippo until it descends. On it's descent, the player will be flung in the direction they're facing with the momentum they approached the hippo with.
-Air Strafing | ✔
-------------- | -------------
-
 ## Imposter Strafing
 ![An Imposter Strafe](https://github.com/Fluffacorn/KFQuakeWikiImages/blob/main/3.gif)
 
 After being launched by a vent, the ability to air strafe is unlocked.
 Air Strafing | ✔
 ------------- | -------------
-
-## Paper Jam
-![A Paper Jam](https://github.com/Fluffacorn/KFQuakeWikiImages/blob/main/5.gif)
-
-Alternating the key used to grind will very suddenly shift the direction your grind is facing. Looks cool B)
-Air Strafing | x\*
-------------- | -------------
-
-***\*Technically, one can air strafe off of this technique. But that's not due to any special properties of a Paper Jam, it's due to Grind Strafing.***
 
 ## Flick Boost
 ![A Flick Boost](https://github.com/Fluffacorn/KFQuakeWikiImages/blob/main/10.gif)
@@ -69,8 +60,29 @@ Approaching a small incline from the side and flicking towards it when approachi
 Air Strafing | x
 ------------- | -------------
 
-## Grind Strafing
-
 ## Port Pass
+*Failing to grind up a slope*
 
-##
+![Failing a grind on a slope](https://github.com/Fluffacorn/KFQuakeWikiImages/blob/main/12.gif) 
+
+*A Port Pass*
+
+![Port Pass](https://github.com/Fluffacorn/KFQuakeWikiImages/blob/main/14.gif)
+
+Grinding up of slopes is generally inconsistent, and is more difficult the steeper a slope is. Grinding from one surface to a slope guarantees you the ability to grind up it, however. Although the gif above shows a transfer from one slope to another, this can also be done from a flat surface to a slope.
+
+## Paper Jam
+![A Paper Jam](https://github.com/Fluffacorn/KFQuakeWikiImages/blob/main/5.gif)
+
+Alternating the key used to grind will very suddenly shift the direction your grind is facing. Looks cool B)
+Air Strafing | x\*
+------------- | -------------
+
+***\*Technically, one can air strafe off of this technique. But that's not due to any special properties of a Paper Jam, it's due to Grind Strafing.***
+
+## Hippo Hop!!!
+![Hippo Hop!!!](https://github.com/Fluffacorn/KFQuakeWikiImages/blob/main/6.gif)
+
+Currently only known to occur on one map, [**Hippos! By Terara/JStatz**](https://github.com/Fluffacorn/KFQuakeWikiImages/blob/main/hippos.bsp). It has been uploaded for this reason. It appears to only consistently work on one hippo, directly across from spawn. On it's rise, the player will be stuck to the hippo until it descends. On it's descent, the player will be flung in the direction they're facing with the momentum they approached the hippo with.
+Air Strafing | ✔
+------------- | -------------

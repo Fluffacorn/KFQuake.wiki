@@ -1,8 +1,8 @@
 ## The Kickflip Quake Wiki
 
 * [Kickflip Quake Tech](https://github.com/Fluffacorn/KFQuake/wiki/Kickflip-Quake-Tech)
-  * [Slippy Trippi (KFQuake Exclusive)](https://github.com/Fluffacorn/KFQuake/wiki/Kickflip-Quake-Tech#slippy-trippi)
-  * [Sussy Swing](https://github.com/Fluffacorn/KFQuake/wiki/Kickflip-Quake-Tech#sussy-swing-kfquake-exclusive)
+  * [Slippy Trippi](https://github.com/Fluffacorn/KFQuake/wiki/Kickflip-Quake-Tech#slippy-trippi)
+  * [Sussy Swing (KFQuake Exclusive)](https://github.com/Fluffacorn/KFQuake/wiki/Kickflip-Quake-Tech#sussy-swing-kfquake-exclusive)
   * [Grind Strafing](https://github.com/Fluffacorn/KFQuake/wiki/Kickflip-Quake-Tech#grind-strafing)
   * [Slope Sling](https://github.com/Fluffacorn/KFQuake/wiki/Kickflip-Quake-Tech#slope-sling) 
   * [Ramp Vault](https://github.com/Fluffacorn/KFQuake/wiki/Kickflip-Quake-Tech#ramp-vault)

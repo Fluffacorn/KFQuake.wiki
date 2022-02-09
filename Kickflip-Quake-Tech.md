@@ -27,14 +27,14 @@ Air Strafing | ✔
 ![A Slope Sling](https://github.com/Fluffacorn/KFQuakeWikiImages/blob/main/1.gif)
 
 Certain slopes will exhibit this behavior, sending you flying in the direction you're moving. The direction you're facing will have no effect on the angle or strength you're sent at. The direction, speed, and height at which you make contact with the slope will all have an effect on the angle and strength.
-Air Strafing | x
+Air Strafing | ✘
 ------------- | -------------
 
 ## Ramp Vault
 ![A Ramp Vault](https://github.com/Fluffacorn/KFQuakeWikiImages/blob/main/7.gif)
 
 Jumping off of a slope will increases the height of your jump tremendously. The direction you're moving will influence the angle you're sent. Jumping down a slope will have the inverse effect, lowering the height of your jump.
-Air Strafing | x
+Air Strafing | ✘
 ------------- | -------------
 
 ## Fall Strafing
@@ -57,7 +57,7 @@ Air Strafing | ✔
 Approaching a small incline from the side and flicking towards it when approaching it's corner will boost you to it's height. Although a flick is the smoothest way to activate this, it can be done simply by skating towards the corner.
 
 ![Simply skating towards the corner](https://github.com/Fluffacorn/KFQuakeWikiImages/blob/main/9.gif)
-Air Strafing | x
+Air Strafing | ✘
 ------------- | -------------
 
 ## Port Pass
@@ -75,7 +75,7 @@ Grinding up of slopes is generally inconsistent, and is more difficult the steep
 ![A Paper Jam](https://github.com/Fluffacorn/KFQuakeWikiImages/blob/main/5.gif)
 
 Alternating the key used to grind will very suddenly shift the direction your grind is facing. Looks cool B)
-Air Strafing | x\*
+Air Strafing | ✘\*
 ------------- | -------------
 
 ***\*Technically, one can air strafe off of this technique. But that's not due to any special properties of a Paper Jam, it's due to Grind Strafing.***

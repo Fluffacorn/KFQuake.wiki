@@ -10,7 +10,7 @@ Stamina has no reason to exist in this mod, it's an annoying feature that gets i
 
 This also rarely comes into play, and is annoying. Your actual rate of healing is unaffected, you will still take normal damage from normal sources (ex. you will still take damage in lava and from being shot.) and will regenerate at the mod's intended rate. This also makes going up stairs easier.
 
-### Fixed the misspelling of the trick names.
+### Changed trick names to match their IRL counterparts.
 
 There's no shot anyone is upset with this change.
 

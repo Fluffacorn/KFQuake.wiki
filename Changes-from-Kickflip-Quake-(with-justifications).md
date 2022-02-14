@@ -4,7 +4,7 @@ It is highly unlikely that *anyone* has spent as much time in this mod as I have
 
 ### Removed the loss of stamina entirely.
 
-Stamina has no reason to exist in this mod, it's an annoying feature that gets in the way of some tricks while not affecting others.
+Stamina has no reason to exist in this mod, it's an annoying feature that gets in the way of some tricks while not affecting others. You are unlikely to notice it in most tricks, and in the tricks where you do notice it, they become impossible without opening a multiplayer server and dropping an ammo bag. It's also annoying to move in general with stamina, as going up stair cases becomes a puzzle game. This mechanic sucks.
 
 ### Removed the loss of health when failing a trick or falling from height (you can still lose health by being shot or falling in a hazardous liquid.)
 

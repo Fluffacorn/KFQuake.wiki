@@ -70,6 +70,10 @@ Air Strafing | ✘
 ![Port Pass](https://github.com/Fluffacorn/KFQuakeWikiImages/blob/main/14.gif)
 
 Grinding up of slopes is generally inconsistent, and is more difficult the steeper a slope is. Grinding from one surface to a slope guarantees you the ability to grind up it, however. Although the gif above shows a transfer from one slope to another, this can also be done from a flat surface to a slope.
+Air Strafing | ✘\*
+------------- | -------------
+
+***\*Technically, one can air strafe off of this technique. But that's not due to any special properties of a Port Pass, it's due to Grind Strafing.***
 
 ## Paper Jam
 ![A Paper Jam](https://github.com/Fluffacorn/KFQuakeWikiImages/blob/main/5.gif)

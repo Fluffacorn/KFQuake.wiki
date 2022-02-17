@@ -13,6 +13,7 @@ Below, you'll find various entries to things I found important enough to list in
   * [Removed both celebration sounds and both music tracks from the game.](https://github.com/Fluffacorn/KFQuake/wiki/Changes-from-Kickflip-Quake-(with-justifications)#removed-both-celebration-sounds-and-both-music-tracks-from-the-game)
 
 * [Kickflip Quake Tech](https://github.com/Fluffacorn/KFQuake/wiki/Kickflip-Quake-Tech)
+  * [Meatsliding](https://github.com/Fluffacorn/KFQuake/wiki/Kickflip-Quake-Tech#meatsliding)
   * [Slippy Trippi](https://github.com/Fluffacorn/KFQuake/wiki/Kickflip-Quake-Tech#slippy-trippi)
   * [Sussy Swing (KFQuake Exclusive)](https://github.com/Fluffacorn/KFQuake/wiki/Kickflip-Quake-Tech#sussy-swing-kfquake-exclusive)
   * [Grind Strafing](https://github.com/Fluffacorn/KFQuake/wiki/Kickflip-Quake-Tech#grind-strafing)

@@ -2,6 +2,18 @@
 Air Strafing | ?
 ------------- | -------------
 
+## Meatsliding
+
+https://user-images.githubusercontent.com/88932730/154439328-ffc9bb31-9cc5-4412-854b-82e3ba7cf760.mp4
+
+Meatsliding is done by holding W + either A or D. Pressing both A and D simultaneously does not give you any bonus speed due to Quake's null-cancelling movement. Provides a roughly 30% increase in speed over just holding W.
+
+https://user-images.githubusercontent.com/88932730/154443570-4dffe861-765e-482a-bc1e-49a6f9c7bf54.mp4
+
+This also applies to pushoffs, however, the difference is noticeably smaller. This is because pushoffs set you to a constant speed, with Meatsliding only being able to gain speed in the cooldown between pushoffs.
+Air Strafing | ✘
+------------- | -------------
+
 ## Slippy Trippi
 ![A Slippi Trippi](https://github.com/Fluffacorn/KFQuakeWikiImages/blob/main/2.gif)
 

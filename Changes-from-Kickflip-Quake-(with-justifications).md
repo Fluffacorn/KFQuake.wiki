@@ -1,6 +1,8 @@
 # Justifications for each change to the game.
 
-It is highly unlikely that *anyone* has spent as much time in this mod as I have, as such, I feel like I understand well what makes this mod great. I will not fundamentally be changing what makes Kickflip Quake what it is, because in my opinion it's already fantastic. It's not an alternative to THPS, it's entirely a freestyle mod which encourages creativity over score. The score is still useless for this reason. Below are my justifications to each change in the source code.
+It is highly unlikely that *anyone* has spent as much time in this mod as I have, as such, I feel like I understand well what makes this mod great. I will not fundamentally be changing what makes Kickflip Quake what it is, because in my opinion it's already fantastic. It's not an alternative to THPS, it's entirely a freestyle mod which encourages creativity over score. The score is still useless for this reason. Below are my justifications to each change in the source code, separated by versions.
+
+## v1.1
 
 ### Removed the loss of stamina entirely.
 
@@ -33,3 +35,21 @@ This is the most drastic change in my opinion. I believe it to be good though, i
 ### Removed both celebration sounds and both music tracks from the game.
 
 You will generally be playing your own music when messing about with this mod, and the celebration sounds were annoying. The music is also very low quality, and may land me in copyright trouble. I don't want to deal with either of these issues, especially when I personally never listen to the music.
+
+## v1.2
+
+### Grind speed has been buffed from 280 to 320. Along with this, dynamic grind speed now exists if going faster than 320 units per second.
+
+Very radical change but I think it's a good one. Makes high speed tricks viable without feeling awful, grinding no longer feels absurdly slow when compared to just walking. This feeling has also been slightly alleviated by the introduction of feather falling. More on that below.
+
+### When going up a rail or going straight, fall speed is set to -120 (Less than half of the original Kickflip Quake's fall speed). When going down a rail or going faster than the default speed, fall speed is set to -280.
+
+This is kinda complicated to explain, so I'll try and simplify it. When going uphill on a rail, your skate speed is decreased due to "gravity". Gravity doesn't exist in Kickflip Quake however, instead, your player is given a Z velocity of -280 to slow you down. This feels horrible, though. It's absurdly slow and makes tricks involving upwards slopes a nightmare to preform. Simply changing it to -120 though creates a new problem, in that going downhill is affected by the exact same Z velocity change. Changing it to -120 makes going downhill also feel bad, because you do not gain nearly the amount of speed you'd hope for. The solution is pretty simple, dynamically change the Z velocity change based on whether or not you're going uphill or downhill. Going straight also had the issue of falloffs feeling horrible. Despite going the same speed as regularly skating, you'd fall twice as fast as normal. This sucks. Now, going uphill and straight forward set you to roughly the same falling speed as just falling off a platform. Going downhill gives you a faster fall speed, because it feels better.
+
+### It's no longer possible to fail a grind due to a lack of speed.
+
+No value change made this feel good, be it an increase or decrease. I realized the issue wasn't that the punishment was too harsh, it's that there was a punishment for going "too slow". Just going up slopes was a dice roll, and that was horrible. Getting rid of it was the only solution I found that wasn't bad, and believe me, I tried everything.
+
+### Exclamation marks do not have a space before them.
+
+I didn't change this in Squirt's comments because they're his comments, I intend to keep them as they are. For everything the player can see though, this looked really dumb. I changed it, there's not a chance any reasonable person has a problem with this. 

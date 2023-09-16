@@ -1,4 +1,4 @@
-*If any tech is exclusive to one version of the mod, I will note it as such. Tricks are not required for the overwhelming majority of tech, they are done out of habit and to memorize timings. Whether a tech unlocks the ability to air strafe will be denoted with the following.*
+*If any tech is exclusive to one version of the mod, I will note it as such. Tricks are not required for the overwhelming majority of tech, they are done out of habit and to memorize timings. As air strafing is the single most important part of advanced maneuvers, whether a tech unlocks the ability to air strafe will be denoted with the following.*
 Air Strafing | ?
 ------------- | -------------
 

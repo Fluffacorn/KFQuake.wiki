@@ -1,6 +1,11 @@
-*If any tech is exclusive to one version of the mod, I will note it as such. Tricks are not required for the overwhelming majority of tech, they are done out of habit and to memorize timings. As air strafing is the single most important part of advanced maneuvers, whether a tech unlocks the ability to air strafe will be denoted with the following.*
+# Preface
+If any tech is exclusive to either KFQuake or Squizmek's Kickflip Quake, I will note it as such. Tricks are not required for the overwhelming majority of tech within this mod, and are primarily performed to aide in the development of muscle memory or to achieve style points.
+Air strafing is the single most important part of advanced maneuvers. Because of this, whether a tech unlocks the ability to air strafe will be denoted with the following.
 Air Strafing | ?
 ------------- | -------------
+
+# Highly Practical Tech
+The following are techniques that are near essential to obtaining a mastery of Kickflip Quake. They are used often and form the basis upon which your routes are born.
 
 ## Meatsliding
 
@@ -86,6 +91,9 @@ Air Strafing | ✘\*
 ------------- | -------------
 
 ***\*Technically, one can air strafe off of this technique. But that's not due to any special properties of a Port Pass, it's due to Grind Strafing.***
+
+# Niche / Funny Tech
+These are rarely used or highly specific techniques that can be applied to some routes. I recommend looking into these if you want a break from the more difficult parts of the mod.
 
 ## Paper Jam
 ![A Paper Jam](https://github.com/Fluffacorn/KFQuakeWikiImages/blob/main/5.gif)
